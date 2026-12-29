@@ -1,6 +1,7 @@
 import React from 'react';
 import { CONFIG } from '../data/config';
 import { Mail, ExternalLink } from 'lucide-react';
+import { SupportButton } from './SupportButton';
 
 interface FooterProps {
   onNavigate: (path: string) => void;
@@ -55,6 +56,21 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               >
                 {CONFIG.SUPPORT_EMAIL}
               </a>
+            </div>
+
+            <div className="pt-3 flex flex-col items-start gap-2">
+              <SupportButton size="sm" />
+              <p className="text-[11px] text-slate-500">
+                <a
+                  href={CONFIG.SUPPORT_US_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-emerald-400 transition underline-offset-2 hover:underline"
+                >
+                  Vaibhav Creates
+                </a>{' '}
+                — Building useful things. Powered by your support.
+              </p>
             </div>
           </div>
 

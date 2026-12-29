@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowLeft, Sparkles, Lock, Code, ShieldCheck } from 'lucide-react';
+import { SupportButton } from '../components/SupportButton';
 
 interface AboutPageProps {
   onNavigate: (path: string) => void;
@@ -68,6 +69,16 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
                 Minimal permissions, browser local storage, and honest functionality.
               </p>
             </div>
+          </div>
+
+          <div className="p-8 rounded-3xl bg-gradient-to-br from-emerald-950/35 via-slate-900 to-slate-900 border border-emerald-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div className="space-y-2">
+              <h2 className="text-xl font-bold text-white">Support Independent Development</h2>
+              <p className="text-sm text-slate-300 max-w-xl">
+                Built with care by <strong className="text-emerald-400">Vaibhav Creates</strong> — Building useful things. Powered by your support. If ProfiVault saves you time, consider supporting us!
+              </p>
+            </div>
+            <SupportButton size="md" className="shrink-0" />
           </div>
         </div>
       </div>

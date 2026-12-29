@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CONFIG } from '../data/config';
 import { LifeBuoy, Mail, HelpCircle, ArrowLeft, CheckCircle2, Loader2, AlertCircle } from 'lucide-react';
+import { SupportButton } from '../components/SupportButton';
 
 interface SupportPageProps {
   onNavigate: (path: string) => void;
@@ -226,6 +227,17 @@ export const SupportPage: React.FC<SupportPageProps> = ({ onNavigate }) => {
               </div>
             </form>
           )}
+        </div>
+
+        {/* Support the Creator Card */}
+        <div className="p-8 rounded-3xl bg-gradient-to-br from-emerald-950/35 via-slate-900 to-slate-900 border border-emerald-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+          <div className="space-y-2">
+            <h2 className="text-xl font-bold text-white">Enjoying ProfiVault?</h2>
+            <p className="text-sm text-slate-300 max-w-xl">
+              ProfiVault is free to use. If it helps make your job applications faster, support <strong className="text-emerald-400">Vaibhav Creates</strong> — Building useful things. Powered by your support.
+            </p>
+          </div>
+          <SupportButton size="md" className="shrink-0" />
         </div>
       </div>
     </div>

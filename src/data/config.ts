@@ -8,6 +8,7 @@ export interface Config {
   SITE_URL: string;
   GITHUB_URL: string;
   LINKEDIN_URL: string;
+  SUPPORT_US_URL: string;
   VERSION: string;
   WEB3FORMS_KEY: string;
 }
@@ -24,6 +25,7 @@ export const CONFIG: Config = {
   SITE_URL: "https://profivaultweb.vercel.app",
   GITHUB_URL: "https://github.com/profivault",
   LINKEDIN_URL: "https://linkedin.com/company/profivault",
+  SUPPORT_US_URL: "https://vaibhavcreates.vercel.app/",
   VERSION: "1.0.0",
   WEB3FORMS_KEY: "4a319cb1-2421-4170-9c31-1c3cf3abded0",
 };

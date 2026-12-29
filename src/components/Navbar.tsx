@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { CONFIG } from '../data/config';
 import { Menu, X, Download, ChevronRight } from 'lucide-react';
+import { SupportButton } from './SupportButton';
 
 interface NavbarProps {
   currentPath: string;
@@ -66,10 +67,10 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
           </div>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+          <nav className="hidden lg:flex items-center gap-3.5 xl:gap-5 text-xs xl:text-sm font-medium text-slate-300">
             <button
               onClick={() => handleNavClick('/')}
-              className={`hover:text-blue-400 transition cursor-pointer ${
+              className={`whitespace-nowrap hover:text-blue-400 transition cursor-pointer ${
                 currentPath === '/' ? 'text-blue-400 font-semibold' : ''
               }`}
             >
@@ -77,25 +78,25 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
             </button>
             <button
               onClick={() => handleNavClick('/', 'features')}
-              className="hover:text-blue-400 transition cursor-pointer"
+              className="whitespace-nowrap hover:text-blue-400 transition cursor-pointer"
             >
               Features
             </button>
             <button
               onClick={() => handleNavClick('/', 'how-it-works')}
-              className="hover:text-blue-400 transition cursor-pointer"
+              className="whitespace-nowrap hover:text-blue-400 transition cursor-pointer"
             >
               How It Works
             </button>
             <button
               onClick={() => handleNavClick('/', 'what-it-does-not-do')}
-              className="hover:text-blue-400 transition cursor-pointer"
+              className="whitespace-nowrap hover:text-blue-400 transition cursor-pointer"
             >
               What It Doesn't Do
             </button>
             <button
               onClick={() => handleNavClick('/privacy-policy')}
-              className={`hover:text-blue-400 transition cursor-pointer ${
+              className={`whitespace-nowrap hover:text-blue-400 transition cursor-pointer ${
                 currentPath === '/privacy' || currentPath === '/privacy-policy' ? 'text-blue-400 font-semibold' : ''
               }`}
             >
@@ -103,13 +104,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
             </button>
             <button
               onClick={() => handleNavClick('/', 'faq')}
-              className="hover:text-blue-400 transition cursor-pointer"
+              className="whitespace-nowrap hover:text-blue-400 transition cursor-pointer"
             >
               FAQ
             </button>
             <button
               onClick={() => handleNavClick('/support')}
-              className={`hover:text-blue-400 transition cursor-pointer ${
+              className={`whitespace-nowrap hover:text-blue-400 transition cursor-pointer ${
                 currentPath === '/support' ? 'text-blue-400 font-semibold' : ''
               }`}
             >
@@ -117,7 +118,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
             </button>
             <button
               onClick={() => handleNavClick('/about')}
-              className={`hover:text-blue-400 transition cursor-pointer ${
+              className={`whitespace-nowrap hover:text-blue-400 transition cursor-pointer ${
                 currentPath === '/about' ? 'text-blue-400 font-semibold' : ''
               }`}
             >
@@ -126,14 +127,15 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
           </nav>
 
           {/* Desktop Right CTA */}
-          <div className="hidden lg:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-2.5 shrink-0">
+            <SupportButton size="sm" />
             <a
               href={CONFIG.CHROME_WEB_STORE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs shadow-lg shadow-blue-600/25 hover:shadow-blue-500/40 border border-blue-400/30 transition transform hover:-translate-y-0.5 active:translate-y-0"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs whitespace-nowrap shadow-lg shadow-blue-600/25 hover:shadow-blue-500/40 border border-blue-400/30 transition transform hover:-translate-y-0.5 active:translate-y-0"
             >
-              <Download className="w-4 h-4" />
+              <Download className="w-4 h-4 shrink-0" />
               <span>Get ProfiVault</span>
             </a>
           </div>
@@ -222,7 +224,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
             </button>
           </div>
 
-          <div className="pt-2 border-t border-slate-900">
+          <div className="pt-3 border-t border-slate-900 space-y-2.5">
             <a
               href={CONFIG.CHROME_WEB_STORE_URL}
               target="_blank"
@@ -232,6 +234,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
               <Download className="w-4 h-4" />
               <span>Get ProfiVault for Chrome</span>
             </a>
+            <SupportButton size="md" fullWidth />
           </div>
         </div>
       )}

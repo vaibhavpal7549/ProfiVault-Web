@@ -1,6 +1,7 @@
 import React from 'react';
 import { CONFIG } from '../data/config';
 import { Download, ShieldCheck } from 'lucide-react';
+import { SupportButton } from '../components/SupportButton';
 
 const ChromeIcon = () => (
   <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24">
@@ -38,6 +39,7 @@ export const FinalCTASection: React.FC = () => {
               <Download className="w-5 h-5" />
               <span>Add ProfiVault to Chrome</span>
             </a>
+            <SupportButton size="lg" className="w-full sm:w-auto" />
           </div>
 
           <div className="pt-4 flex items-center justify-center gap-4 text-xs text-slate-400">
