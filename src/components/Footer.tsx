@@ -7,7 +7,7 @@ interface FooterProps {
   onNavigate: (path: string) => void;
 }
 
-const CURRENT_YEAR = new Date().getFullYear();
+const COPYRIGHT_YEAR = 2027;
 
 export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   const handleLinkClick = (path: string, sectionId?: string) => {
@@ -212,7 +212,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         {/* Bottom copyright notice */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            &copy; {CURRENT_YEAR} {CONFIG.PRODUCT_NAME}. All rights reserved.
+            &copy; {COPYRIGHT_YEAR} {CONFIG.PRODUCT_NAME}. All rights reserved.
           </div>
           <div className="flex items-center gap-4 text-slate-500">
             <span>Chrome Web Store is a trademark of Google LLC.</span>
